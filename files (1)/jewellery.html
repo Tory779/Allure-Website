@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jewellery — ALLURE</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@400;500&family=Jost:wght@300;400;500&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <nav class="nav" aria-label="Main">
+      <a href="index.html#shop">Shop</a>
+      <a href="catalogue.html">Catalogue</a>
+      <a href="index.html#story">About</a>
+    </nav>
+    <a class="wordmark" href="index.html">ALLURE</a>
+    <a class="cart-link" href="cart.html" aria-label="Cart">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M5 8h14l-1 12H6L5 8z"/>
+        <path d="M9 8V6.5a3 3 0 0 1 6 0V8"/>
+      </svg>
+      <span class="cart-count" hidden>0</span>
+    </a>
+  </header>
+
+  <main>
+    <section class="page-head">
+      <h1>Jewellery</h1>
+      <p>Earrings, necklaces and rings.</p>
+    </section>
+
+    <section class="products" aria-label="Jewellery">
+      <div class="grid">
+        <article class="piece" data-id="jewellery-pearl-studs" data-price="58000" data-description="Freshwater pearl studs on a gold-plated post. Small, bright and easy to wear every day.">
+          <div class="arch">
+            <!-- <img src="images/jewellery-pearl-studs.jpg" alt="The Pearl Studs"> -->
+          </div>
+          <h3><button type="button" class="piece-open">The Pearl Studs</button></h3>
+          <p>Freshwater pearls on a gold post.</p>
+        </article>
+        <article class="piece" data-id="jewellery-chain-necklace" data-price="72000" data-description="A fine link necklace with a polished gold finish. It sits at the collarbone and layers easily.">
+          <div class="arch">
+            <!-- <img src="images/jewellery-chain-necklace.jpg" alt="The Chain Necklace"> -->
+          </div>
+          <h3><button type="button" class="piece-open">The Chain Necklace</button></h3>
+          <p>Fine link with a polished finish.</p>
+        </article>
+        <article class="piece" data-id="jewellery-signet-ring" data-price="64000" data-description="A signet ring with an oval face and a polished finish. Wear it alone or stacked.">
+          <div class="arch">
+            <!-- <img src="images/jewellery-signet-ring.jpg" alt="The Signet Ring"> -->
+          </div>
+          <h3><button type="button" class="piece-open">The Signet Ring</button></h3>
+          <p>Oval face, polished finish.</p>
+        </article>
+        <article class="piece" data-id="jewellery-hoop-earrings" data-price="52000" data-description="Medium hoops that stay light on the ear. Polished gold finish with a secure click closure.">
+          <div class="arch">
+            <!-- <img src="images/jewellery-hoop-earrings.jpg" alt="The Hoop Earrings"> -->
+          </div>
+          <h3><button type="button" class="piece-open">The Hoop Earrings</button></h3>
+          <p>Medium size and lightweight.</p>
+        </article>
+        <article class="piece" data-id="jewellery-stone-pendant" data-price="80000" data-description="A burgundy stone, hand-set on a fine chain. The length is adjustable.">
+          <div class="arch">
+            <!-- <img src="images/jewellery-stone-pendant.jpg" alt="The Stone Pendant"> -->
+          </div>
+          <h3><button type="button" class="piece-open">The Stone Pendant</button></h3>
+          <p>A burgundy stone on a fine chain.</p>
+        </article>
+        <article class="piece" data-id="jewellery-slim-bangle" data-price="56000" data-description="An open-ended bangle that slides on easily. Slim enough to stack with others.">
+          <div class="arch">
+            <!-- <img src="images/jewellery-slim-bangle.jpg" alt="The Slim Bangle"> -->
+          </div>
+          <h3><button type="button" class="piece-open">The Slim Bangle</button></h3>
+          <p>Open-ended and easy to stack.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <p>© 2026 ALLURE</p>
+  </footer>
+
+  <script src="cart.js"></script>
+</body>
+</html>

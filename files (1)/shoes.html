@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shoes — ALLURE</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@400;500&family=Jost:wght@300;400;500&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <nav class="nav" aria-label="Main">
+      <a href="index.html#shop">Shop</a>
+      <a href="catalogue.html">Catalogue</a>
+      <a href="index.html#story">About</a>
+    </nav>
+    <a class="wordmark" href="index.html">ALLURE</a>
+    <a class="cart-link" href="cart.html" aria-label="Cart">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M5 8h14l-1 12H6L5 8z"/>
+        <path d="M9 8V6.5a3 3 0 0 1 6 0V8"/>
+      </svg>
+      <span class="cart-count" hidden>0</span>
+    </a>
+  </header>
+
+  <main>
+    <section class="page-head">
+      <h1>Shoes</h1>
+      <p>From daily loafers to evening heels.</p>
+    </section>
+
+    <section class="products" aria-label="Shoes">
+      <div class="grid">
+        <article class="piece" data-id="shoes-evening-heel" data-price="135000" data-description="A satin evening shoe on a comfortable block heel. Pointed toe and a padded insole for long nights.">
+          <div class="arch">
+            <!-- <img src="images/shoes-evening-heel.jpg" alt="The Evening Heel"> -->
+          </div>
+          <h3><button type="button" class="piece-open">The Evening Heel</button></h3>
+          <p>Satin with a block heel.</p>
+        </article>
+        <article class="piece" data-id="shoes-daily-loafer" data-price="118000" data-description="A loafer in polished leather with a cushioned sole. Made to be worn every day.">
+          <div class="arch">
+            <!-- <img src="images/shoes-daily-loafer.jpg" alt="The Daily Loafer"> -->
+          </div>
+          <h3><button type="button" class="piece-open">The Daily Loafer</button></h3>
+          <p>Polished leather, cushioned sole.</p>
+        </article>
+        <article class="piece" data-id="shoes-ballet-flat" data-price="92000" data-description="A ballet flat in soft nappa leather with a small bow. Flexible and light.">
+          <div class="arch">
+            <!-- <img src="images/shoes-ballet-flat.jpg" alt="The Ballet Flat"> -->
+          </div>
+          <h3><button type="button" class="piece-open">The Ballet Flat</button></h3>
+          <p>Soft nappa with a bow.</p>
+        </article>
+        <article class="piece" data-id="shoes-city-boot" data-price="160000" data-description="An ankle boot with a stacked heel and a side zip. Leather upper and a grippy rubber sole.">
+          <div class="arch">
+            <!-- <img src="images/shoes-city-boot.jpg" alt="The City Boot"> -->
+          </div>
+          <h3><button type="button" class="piece-open">The City Boot</button></h3>
+          <p>Ankle height with a stacked heel.</p>
+        </article>
+        <article class="piece" data-id="shoes-summer-sandal" data-price="76000" data-description="A flat sandal with a slim ankle strap. The leather footbed softens with wear.">
+          <div class="arch">
+            <!-- <img src="images/shoes-summer-sandal.jpg" alt="The Summer Sandal"> -->
+          </div>
+          <h3><button type="button" class="piece-open">The Summer Sandal</button></h3>
+          <p>Flat, with an ankle strap.</p>
+        </article>
+        <article class="piece" data-id="shoes-court-sneaker" data-price="85000" data-description="A clean white leather sneaker with a low profile. It goes with tailoring and denim alike.">
+          <div class="arch">
+            <!-- <img src="images/shoes-court-sneaker.jpg" alt="The Court Sneaker"> -->
+          </div>
+          <h3><button type="button" class="piece-open">The Court Sneaker</button></h3>
+          <p>Clean white leather.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <p>© 2026 ALLURE</p>
+  </footer>
+
+  <script src="cart.js"></script>
+</body>
+</html>

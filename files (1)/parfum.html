@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Parfum — ALLURE</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@400;500&family=Jost:wght@300;400;500&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <nav class="nav" aria-label="Main">
+      <a href="index.html#shop">Shop</a>
+      <a href="catalogue.html">Catalogue</a>
+      <a href="index.html#story">About</a>
+    </nav>
+    <a class="wordmark" href="index.html">ALLURE</a>
+    <a class="cart-link" href="cart.html" aria-label="Cart">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M5 8h14l-1 12H6L5 8z"/>
+        <path d="M9 8V6.5a3 3 0 0 1 6 0V8"/>
+      </svg>
+      <span class="cart-count" hidden>0</span>
+    </a>
+  </header>
+
+  <main>
+    <section class="page-head">
+      <h1>Parfum</h1>
+      <p>Signature scents for every mood.</p>
+    </section>
+
+    <section class="products" aria-label="Parfum">
+      <div class="grid">
+        <article class="piece" data-id="parfum-allure-no-1" data-price="98000" data-description="Our signature eau de parfum. It opens with rose, settles into amber and finishes on dry cedar.">
+          <div class="arch">
+            <!-- <img src="images/parfum-allure-no-1.jpg" alt="Allure No. 1"> -->
+          </div>
+          <h3><button type="button" class="piece-open">Allure No. 1</button></h3>
+          <p>Rose, amber and cedar.</p>
+        </article>
+        <article class="piece" data-id="parfum-allure-no-2" data-price="98000" data-description="A green, airy eau de parfum. Fig leaf over a soft base of white musk.">
+          <div class="arch">
+            <!-- <img src="images/parfum-allure-no-2.jpg" alt="Allure No. 2"> -->
+          </div>
+          <h3><button type="button" class="piece-open">Allure No. 2</button></h3>
+          <p>Fig leaf and white musk.</p>
+        </article>
+        <article class="piece" data-id="parfum-allure-no-3" data-price="98000" data-description="A deep eau de parfum for evenings. Black vanilla wrapped in a trail of smoke.">
+          <div class="arch">
+            <!-- <img src="images/parfum-allure-no-3.jpg" alt="Allure No. 3"> -->
+          </div>
+          <h3><button type="button" class="piece-open">Allure No. 3</button></h3>
+          <p>Black vanilla and smoke.</p>
+        </article>
+        <article class="piece" data-id="parfum-discovery-set" data-price="68000" data-description="All three eau de parfum scents in travel sizes. A simple way to find your favourite.">
+          <div class="arch">
+            <!-- <img src="images/parfum-discovery-set.jpg" alt="The Discovery Set"> -->
+          </div>
+          <h3><button type="button" class="piece-open">The Discovery Set</button></h3>
+          <p>Three scents in travel sizes.</p>
+        </article>
+        <article class="piece" data-id="parfum-body-oil" data-price="42000" data-description="A light body oil scented with Allure No. 1. It absorbs quickly and leaves skin soft.">
+          <div class="arch">
+            <!-- <img src="images/parfum-body-oil.jpg" alt="The Body Oil"> -->
+          </div>
+          <h3><button type="button" class="piece-open">The Body Oil</button></h3>
+          <p>Scented with Allure No. 1.</p>
+        </article>
+        <article class="piece" data-id="parfum-candle" data-price="35000" data-description="A hand-poured soy wax candle in a burgundy glass. Scented with notes from Allure No. 1.">
+          <div class="arch">
+            <!-- <img src="images/parfum-candle.jpg" alt="The Candle"> -->
+          </div>
+          <h3><button type="button" class="piece-open">The Candle</button></h3>
+          <p>Hand-poured in soy wax.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <p>© 2026 ALLURE</p>
+  </footer>
+
+  <script src="cart.js"></script>
+</body>
+</html>

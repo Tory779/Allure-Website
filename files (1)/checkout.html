@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Checkout — ALLURE</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@400;500&family=Jost:wght@300;400;500&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <nav class="nav" aria-label="Main">
+      <a href="index.html#shop">Shop</a>
+      <a href="catalogue.html">Catalogue</a>
+      <a href="index.html#story">About</a>
+    </nav>
+    <a class="wordmark" href="index.html">ALLURE</a>
+    <a class="cart-link" href="cart.html" aria-label="Cart">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M5 8h14l-1 12H6L5 8z"/>
+        <path d="M9 8V6.5a3 3 0 0 1 6 0V8"/>
+      </svg>
+      <span class="cart-count" hidden>0</span>
+    </a>
+  </header>
+
+  <main>
+    <section class="page-head">
+      <h1>Checkout</h1>
+      <p>Enter your delivery details to place the order.</p>
+    </section>
+
+    <div id="checkout" class="checkout">
+      <form id="order-form">
+        <h2>Delivery details</h2>
+        <label class="field">
+          <span>Full name</span>
+          <input type="text" name="name" autocomplete="name" required>
+        </label>
+        <label class="field">
+          <span>Email address</span>
+          <input type="email" name="email" autocomplete="email" required>
+        </label>
+        <label class="field">
+          <span>Phone number</span>
+          <input type="tel" name="phone" autocomplete="tel" required>
+        </label>
+        <label class="field">
+          <span>Delivery address</span>
+          <textarea name="address" rows="3" autocomplete="street-address" required></textarea>
+        </label>
+        <label class="field">
+          <span>City</span>
+          <input type="text" name="city" autocomplete="address-level2" required>
+        </label>
+        <button type="submit" class="button button--solid">Place order</button>
+      </form>
+
+      <aside aria-label="Order summary">
+        <h2>Order summary</h2>
+        <ul class="order-lines" id="order-lines"></ul>
+        <p class="order-total"><span>Total</span><span id="order-total"></span></p>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="foot">
+    <p>© 2026 ALLURE</p>
+  </footer>
+
+  <script src="cart.js"></script>
+  <script>
+    const checkout = document.getElementById("checkout");
+    const form = document.getElementById("order-form");
+    const cart = loadCart();
+
+    // Replaces the whole checkout area with a short message and a link.
+    function showMessage(heading, text, linkLabel, href) {
+      const title = document.createElement("h2");
+      title.textContent = heading;
+      const body = document.createElement("p");
+      body.textContent = text;
+      const link = document.createElement("a");
+      link.className = "button button--dark";
+      link.href = href;
+      link.textContent = linkLabel;
+      checkout.className = "message";
+      checkout.replaceChildren(title, body, link);
+    }
+
+    if (cart.length === 0) {
+      showMessage("Your cart is empty", "Add a piece before checking out.", "Continue shopping", "catalogue.html");
+    } else {
+      const lines = document.getElementById("order-lines");
+      cart.forEach((item) => {
+        const line = document.createElement("li");
+        const label = document.createElement("span");
+        label.textContent = item.qty + " × " + item.name;
+        const amount = document.createElement("span");
+        amount.textContent = formatPrice(item.price * item.qty);
+        line.append(label, amount);
+        lines.append(line);
+      });
+      document.getElementById("order-total").textContent = formatPrice(cartTotal(cart));
+    }
+
+    form.addEventListener("submit", (event) => {
+      event.preventDefault();
+
+      const order = {
+        customer: Object.fromEntries(new FormData(form)),
+        items: loadCart(),
+        total: cartTotal(loadCart()),
+      };
+
+      // Orders are not sent anywhere yet. To take real orders, send `order`
+      // to your server or payment provider (for example Paystack) here.
+
+      clearCart();
+      showMessage("Thank you", "Your order has been received.", "Continue shopping", "catalogue.html");
+    });
+  </script>
+</body>
+</html>

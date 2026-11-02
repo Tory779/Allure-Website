@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gifts — ALLURE</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@400;500&family=Jost:wght@300;400;500&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <nav class="nav" aria-label="Main">
+      <a href="index.html#shop">Shop</a>
+      <a href="catalogue.html">Catalogue</a>
+      <a href="index.html#story">About</a>
+    </nav>
+    <a class="wordmark" href="index.html">ALLURE</a>
+    <a class="cart-link" href="cart.html" aria-label="Cart">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M5 8h14l-1 12H6L5 8z"/>
+        <path d="M9 8V6.5a3 3 0 0 1 6 0V8"/>
+      </svg>
+      <span class="cart-count" hidden>0</span>
+    </a>
+  </header>
+
+  <main>
+    <section class="page-head">
+      <h1>Gifts</h1>
+      <p>Pieces chosen to be given.</p>
+    </section>
+
+    <section class="products" aria-label="Gifts">
+      <div class="grid">
+        <article class="piece" data-id="gifts-gift-card" data-price="50000" data-description="A gift card sent by email and ready to use on any ALLURE piece.">
+          <div class="arch">
+            <!-- <img src="images/gifts-gift-card.jpg" alt="The Gift Card"> -->
+          </div>
+          <h3><button type="button" class="piece-open">The Gift Card</button></h3>
+          <p>Sent by email.</p>
+        </article>
+        <article class="piece" data-id="gifts-parfum-duo" data-price="74000" data-description="Allure No. 1 and Allure No. 2 together in a presentation box.">
+          <div class="arch">
+            <!-- <img src="images/gifts-parfum-duo.jpg" alt="The Parfum Duo"> -->
+          </div>
+          <h3><button type="button" class="piece-open">The Parfum Duo</button></h3>
+          <p>Two scents in a gift box.</p>
+        </article>
+        <article class="piece" data-id="gifts-silk-scarf-box" data-price="70000" data-description="Our silk scarf wrapped in sand tissue and presented in a burgundy box.">
+          <div class="arch">
+            <!-- <img src="images/gifts-silk-scarf-box.jpg" alt="The Silk Scarf Box"> -->
+          </div>
+          <h3><button type="button" class="piece-open">The Silk Scarf Box</button></h3>
+          <p>Wrapped in sand tissue.</p>
+        </article>
+        <article class="piece" data-id="gifts-leather-set" data-price="66000" data-description="A card holder and key ring in burgundy leather, boxed together.">
+          <div class="arch">
+            <!-- <img src="images/gifts-leather-set.jpg" alt="The Leather Set"> -->
+          </div>
+          <h3><button type="button" class="piece-open">The Leather Set</button></h3>
+          <p>Card holder and key ring.</p>
+        </article>
+        <article class="piece" data-id="gifts-cashmere-wrap" data-price="125000" data-description="A soft cashmere wrap, presented in a gift bag.">
+          <div class="arch">
+            <!-- <img src="images/gifts-cashmere-wrap.jpg" alt="The Cashmere Wrap"> -->
+          </div>
+          <h3><button type="button" class="piece-open">The Cashmere Wrap</button></h3>
+          <p>Soft, and ready to give.</p>
+        </article>
+        <article class="piece" data-id="gifts-jewellery-box" data-price="95000" data-description="A pendant and a pair of earrings together in a gift box.">
+          <div class="arch">
+            <!-- <img src="images/gifts-jewellery-box.jpg" alt="The Jewellery Box"> -->
+          </div>
+          <h3><button type="button" class="piece-open">The Jewellery Box</button></h3>
+          <p>A pendant and earrings together.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <p>© 2026 ALLURE</p>
+  </footer>
+
+  <script src="cart.js"></script>
+</body>
+</html>

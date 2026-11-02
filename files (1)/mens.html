@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Men’s fashion — ALLURE</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@400;500&family=Jost:wght@300;400;500&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <nav class="nav" aria-label="Main">
+      <a href="index.html#shop">Shop</a>
+      <a href="catalogue.html">Catalogue</a>
+      <a href="index.html#story">About</a>
+    </nav>
+    <a class="wordmark" href="index.html">ALLURE</a>
+    <a class="cart-link" href="cart.html" aria-label="Cart">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M5 8h14l-1 12H6L5 8z"/>
+        <path d="M9 8V6.5a3 3 0 0 1 6 0V8"/>
+      </svg>
+      <span class="cart-count" hidden>0</span>
+    </a>
+  </header>
+
+  <main>
+    <section class="page-head">
+      <h1>Men’s fashion</h1>
+      <p>Tailoring, knitwear and outerwear, cut to last.</p>
+    </section>
+
+    <section class="products" aria-label="Men’s fashion">
+      <div class="grid">
+        <article class="piece" data-id="mens-wool-overcoat" data-price="195000" data-description="A single-breasted overcoat in dense wool, cut to fall just below the knee. Notch lapels, two flap pockets and a full lining.">
+          <div class="arch">
+             <!-- <img src="images/mens-wool-overcoat.jpg" alt="The Wool Overcoat">  -->
+          </div>
+          <h3><button type="button" class="piece-open">The Wool Overcoat</button></h3>
+          <p>Single-breasted, mid-length.</p>
+        </article>
+        <article class="piece" data-id="mens-tailored-blazer" data-price="165000" data-description="A softly structured blazer in wool twill with a natural shoulder. Two buttons, a half canvas and a lining in dusty pink.">
+          <div class="arch">
+            <!-- <img src="images/mens-tailored-blazer.jpg" alt="The Tailored Blazer">  -->
+          </div>
+          <h3><button type="button" class="piece-open">The Tailored Blazer</button></h3>
+          <p>Soft-shouldered wool twill.</p>
+        </article>
+        <article class="piece" data-id="mens-merino-crew" data-price="85000" data-description="A fine-gauge crew neck knitted from merino wool. Light enough to layer and warm enough to wear alone.">
+          <div class="arch">
+             <!-- <img src="images/mens-merino-crew.jpg" alt="The Merino Crew"> -->
+          </div>
+          <h3><button type="button" class="piece-open">The Merino Crew</button></h3>
+          <p>Fine-gauge knit in creme.</p>
+        </article>
+        <article class="piece" data-id="mens-pleated-trouser" data-price="95000" data-description="A high-waisted trouser with a single pleat and a tapered leg. Finished with side adjusters and a clean hem.">
+          <div class="arch">
+             <!-- <img src="images/mens-pleated-trouser.jpg" alt="The Pleated Trouser">  -->
+          </div>
+          <h3><button type="button" class="piece-open">The Pleated Trouser</button></h3>
+          <p>High waist, tapered leg.</p>
+        </article>
+        <article class="piece" data-id="mens-poplin-shirt" data-price="72000" data-description="A crisp cotton poplin shirt with a concealed placket and a soft collar. Easy to wear tucked in or loose.">
+          <div class="arch">
+            <!-- <img src="images/mens-poplin-shirt.jpg" alt="The Poplin Shirt">  -->
+          </div>
+          <h3><button type="button" class="piece-open">The Poplin Shirt</button></h3>
+          <p>Crisp cotton with a concealed placket.</p>
+        </article>
+        <article class="piece" data-id="mens-leather-bomber" data-price="240000" data-description="A bomber jacket in supple lambskin with ribbed cuffs and hem. Zip front and a silk-blend lining.">
+          <div class="arch">
+             <!-- <img src="images/mens-leather-bomber.jpg" alt="The Leather Bomber">  -->
+          </div>
+          <h3><button type="button" class="piece-open">The Leather Bomber</button></h3>
+          <p>Supple lambskin with ribbed cuffs.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <p>© 2026 ALLURE</p>
+  </footer>
+
+  <script src="cart.js"></script>
+</body>
+</html>

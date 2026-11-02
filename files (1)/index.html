@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ALLURE</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@400;500&family=Jost:wght@300;400;500&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <nav class="nav" aria-label="Main">
+      <a href="#shop">Shop</a>
+      <a href="catalogue.html">Catalogue</a>
+      <a href="#story">About</a>
+    </nav>
+    <a class="wordmark" href="index.html">ALLURE</a>
+    <a class="cart-link" href="cart.html" aria-label="Cart">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M5 8h14l-1 12H6L5 8z"/>
+        <path d="M9 8V6.5a3 3 0 0 1 6 0V8"/>
+      </svg>
+      <span class="cart-count" hidden>0</span>
+    </a>
+  </header>
+
+  <main>
+    <section class="hero" id="shop">
+      <div class="hero__slides" aria-hidden="true">
+        <img class="hero__slide is-active" src="Carousel/No 1.jpg" alt="">
+        <img class="hero__slide" src="Carousel/No 2.jpg" alt="">
+        <img class="hero__slide" src="Carousel/No 3.jpg" alt="">
+      </div>
+      <div>
+        <h1>Dress for the entrance.</h1>
+        <p>The new season, cut in silk, wool and soft leather.</p>
+        <a class="button" href="catalogue.html">Shop now</a>
+      </div>
+    </section>
+
+    <section class="bestsellers" id="bestsellers">
+      <h2>Best sellers</h2>
+      <div class="grid">
+        <article class="piece" data-id="femininity-slip-dress" data-price="120000" data-description="A bias-cut slip dress in silk satin that skims the body and moves with you. Thin adjustable straps and a mid-calf length.">
+          <div class="arch">
+            <img src="images/femininity-slip-dress.jpg" alt="The Slip Dress">
+          </div>
+          <h3><button type="button" class="piece-open">The Slip Dress</button></h3>
+          <p>Bias-cut silk satin.</p>
+        </article>
+        <article class="piece" data-id="femininity-sable-trench" data-price="210000" data-description="A double-breasted trench in a deep sable shade, cut to floor length. Storm flap, belted waist and a removable lining.">
+          <div class="arch">
+            <!-- <img src="images/femininity-sable-trench.jpg" alt="The Sable Trench"> -->
+          </div>
+          <h3><button type="button" class="piece-open">The Sable Trench</button></h3>
+          <p>Double-breasted, floor length.</p>
+        </article>
+        <article class="piece" data-id="femininity-bow-blouse" data-price="78000" data-description="A soft crepe blouse with a neck tie you can bow or leave loose. Long sleeves with buttoned cuffs.">
+          <div class="arch">
+            <!-- <img src="images/femininity-bow-blouse.jpg" alt="The Bow Blouse"> -->
+          </div>
+          <h3><button type="button" class="piece-open">The Bow Blouse</button></h3>
+          <p>Soft crepe with a tied neck.</p>
+        </article>
+        <article class="piece" data-id="parfum-allure-no-1" data-price="98000" data-description="Our signature eau de parfum. It opens with rose, settles into amber and finishes on dry cedar.">
+          <div class="arch">
+            <!-- <img src="images/parfum-allure-no-1.jpg" alt="Allure No. 1"> -->
+          </div>
+          <h3><button type="button" class="piece-open">Allure No. 1</button></h3>
+          <p>Rose, amber and cedar.</p>
+        </article>
+      </div>
+      <p class="more"><a class="button button--dark" href="catalogue.html">See the full catalogue</a></p>
+    </section>
+
+    <section class="story" id="story">
+      <blockquote>Some clothes are for the day. Allure is for the entrance.</blockquote>
+    </section>
+  </main>
+
+  <footer class="signup">
+    <h2>Join the list</h2>
+    <p>First access to new drops and private fittings.</p>
+    <form>
+      <input type="email" placeholder="Email address" aria-label="Email address" required>
+      <button type="submit">Subscribe</button>
+    </form>
+    <p class="fine">© 2026 ALLURE</p>
+  </footer>
+
+  <script src="cart.js"></script>
+  <script>
+    document.querySelector('form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      e.target.outerHTML = '<p>You are on the list.</p>';
+    });
+
+    const heroSlides = document.querySelectorAll('.hero__slide');
+    let activeHeroSlide = 0;
+    window.setInterval(() => {
+      heroSlides[activeHeroSlide].classList.remove('is-active');
+      activeHeroSlide = (activeHeroSlide + 1) % heroSlides.length;
+      heroSlides[activeHeroSlide].classList.add('is-active');
+    }, 10000);
+  </script>
+</body>
+</html>
